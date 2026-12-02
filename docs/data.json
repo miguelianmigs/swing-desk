@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-01 00:59 ET",
+ "updated": "2026-12-02 08:12 ET",
  "account": 243.0,
  "risk_pct": 2.0,
  "latest": [],
  "history": [
+  {
+   "date": "2026-12-02 08:12 ET",
+   "picks": []
+  },
   {
    "date": "2026-12-01 00:59 ET",
    "picks": []
@@ -239,15 +243,11 @@
   {
    "date": "2026-10-08 10:46 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-07 15:42 ET",
-   "picks": []
   }
  ],
  "market": {
   "ok": false,
-  "note": "Market weak: QQQ -6.6% vs its 50-day average"
+  "note": "Market weak: QQQ -4.7% vs its 50-day average"
  },
  "skipped": [],
  "tracked": [
