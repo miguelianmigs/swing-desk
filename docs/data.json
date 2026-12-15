@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-12 02:48 ET",
+ "updated": "2026-12-15 07:08 ET",
  "account": 243.0,
  "risk_pct": 2.0,
  "latest": [],
  "history": [
+  {
+   "date": "2026-12-15 07:08 ET",
+   "picks": []
+  },
   {
    "date": "2026-12-12 02:48 ET",
    "picks": []
@@ -239,15 +243,11 @@
   {
    "date": "2026-10-14 16:00 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-14 11:00 ET",
-   "picks": []
   }
  ],
  "market": {
   "ok": false,
-  "note": "Market weak: QQQ -7.0% vs its 50-day average"
+  "note": "Market weak: QQQ -7.9% vs its 50-day average"
  },
  "skipped": [],
  "tracked": [
@@ -439,27 +439,41 @@
    "target": 14.16,
    "breakeven": 13.5,
    "market_ok": false,
-   "status": "open",
+   "status": "loss",
    "type": "pullback",
    "fill": 12.84,
    "filled": "2026-11-27",
-   "live_stop": 12.84
+   "live_stop": 12.84,
+   "exit": 12.69,
+   "closed": "2026-11-27",
+   "r": -0.17
+  },
+  {
+   "ticker": "PERI",
+   "date": "2026-12-15",
+   "entry": 11.79,
+   "stop": 11.22,
+   "target": 12.93,
+   "breakeven": 12.36,
+   "market_ok": false,
+   "status": "waiting",
+   "type": "breakout"
   }
  ],
  "scorecard": {
-  "alerts": 13,
+  "alerts": 14,
   "filled": 10,
-  "closed": 9,
+  "closed": 10,
   "wins": 1,
-  "win_rate": 11,
-  "avg_r": -0.61,
-  "per_trade": -2.98,
-  "open": 1,
-  "waiting": 0,
+  "win_rate": 10,
+  "avg_r": -0.57,
+  "per_trade": -2.76,
+  "open": 0,
+  "waiting": 1,
   "by_type": {
    "pullback": {
-    "closed": 9,
-    "win_rate": 11
+    "closed": 10,
+    "win_rate": 10
    }
   }
  },
