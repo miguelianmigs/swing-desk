@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-16 17:43 ET",
+ "updated": "2026-12-17 14:53 ET",
  "account": 243.0,
  "risk_pct": 2.0,
  "latest": [],
  "history": [
+  {
+   "date": "2026-12-17 14:53 ET",
+   "picks": []
+  },
   {
    "date": "2026-12-16 17:43 ET",
    "picks": []
@@ -239,15 +243,11 @@
   {
    "date": "2026-10-15 16:09 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-15 15:57 ET",
-   "picks": []
   }
  ],
  "market": {
   "ok": false,
-  "note": "Market weak: QQQ -6.2% vs its 50-day average"
+  "note": "Market weak: QQQ -2.1% vs its 50-day average"
  },
  "skipped": [],
  "tracked": [
@@ -456,7 +456,7 @@
    "target": 12.93,
    "breakeven": 12.36,
    "market_ok": false,
-   "status": "waiting",
+   "status": "no_fill",
    "type": "breakout"
   }
  ],
@@ -469,7 +469,7 @@
   "avg_r": -0.57,
   "per_trade": -2.76,
   "open": 0,
-  "waiting": 1,
+  "waiting": 0,
   "by_type": {
    "pullback": {
     "closed": 10,
@@ -484,7 +484,7 @@
   "watch": []
  },
  "options": {
-  "date": "2026-12-16 17:43 ET",
+  "date": "2026-12-17 14:53 ET",
   "market_ok": false,
   "picks": [],
   "signals": 0,
