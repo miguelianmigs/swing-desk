@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-17 18:46 ET",
+ "updated": "2026-12-18 18:49 ET",
  "account": 243.0,
  "risk_pct": 2.0,
  "latest": [],
  "history": [
+  {
+   "date": "2026-12-18 18:49 ET",
+   "picks": []
+  },
   {
    "date": "2026-12-17 18:46 ET",
    "picks": []
@@ -239,15 +243,11 @@
   {
    "date": "2026-10-16 11:00 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-15 16:26 ET",
-   "picks": []
   }
  ],
  "market": {
   "ok": false,
-  "note": "Market weak: QQQ -1.8% vs its 50-day average"
+  "note": "Market weak: QQQ -0.0% vs its 50-day average"
  },
  "skipped": [],
  "tracked": [
@@ -458,10 +458,21 @@
    "market_ok": false,
    "status": "no_fill",
    "type": "breakout"
+  },
+  {
+   "ticker": "VISN",
+   "date": "2026-12-18",
+   "entry": 4.43,
+   "stop": 4.0,
+   "target": 5.29,
+   "breakeven": 4.86,
+   "market_ok": false,
+   "status": "waiting",
+   "type": "breakout"
   }
  ],
  "scorecard": {
-  "alerts": 14,
+  "alerts": 15,
   "filled": 10,
   "closed": 10,
   "wins": 1,
@@ -469,7 +480,7 @@
   "avg_r": -0.57,
   "per_trade": -2.76,
   "open": 0,
-  "waiting": 0,
+  "waiting": 1,
   "by_type": {
    "pullback": {
     "closed": 10,
@@ -484,7 +495,7 @@
   "watch": []
  },
  "options": {
-  "date": "2026-12-17 18:46 ET",
+  "date": "2026-12-18 18:49 ET",
   "market_ok": false,
   "picks": [],
   "signals": 0,
