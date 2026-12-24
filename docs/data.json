@@ -1,40 +1,191 @@
 {
- "updated": "2026-12-23 15:51 ET",
+ "updated": "2026-12-24 15:47 ET",
  "account": 243.0,
  "risk_pct": 2.0,
  "latest": [
   {
-   "entry": 3.77,
-   "stop": 3.45,
-   "target": 4.25,
-   "breakeven": 4.01,
-   "shares": 15,
-   "cost": 56.55,
-   "risk": 4.8,
-   "reward": 7.2,
-   "stop_pct": 8.49,
+   "entry": 15.52,
+   "stop": 14.71,
+   "target": 16.73,
+   "breakeven": 16.12,
+   "shares": 6,
+   "cost": 93.12,
+   "risk": 4.86,
+   "reward": 7.26,
+   "stop_pct": 5.22,
    "type": "pullback",
-   "price": 3.7,
-   "change": 4.96,
-   "rvol": 0.86,
-   "ticker": "AMC",
+   "price": 15.33,
+   "change": 2.06,
+   "rvol": 0.57,
+   "ticker": "TTD",
    "sector": "Communication Services",
-   "name": "AMC Entertainment Holdings, Inc",
-   "earnings": "2027-02-23",
-   "news": "https://finance.yahoo.com/quote/AMC/news",
-   "grade": "D",
-   "fscore": 2,
+   "name": "The Trade Desk, Inc.",
+   "earnings": "2027-02-25",
+   "news": "https://finance.yahoo.com/quote/TTD/news",
+   "grade": "B",
+   "fscore": 4,
    "good": [
-    "revenue +32%",
+    "76% margins",
+    "more cash than debt",
     "cash-flow positive"
    ],
    "bad": [
-    "heavy debt $7,560M vs $752M cash",
-    "shares up 74% (dilution)"
+    "revenue -0%"
+   ]
+  },
+  {
+   "entry": 4.25,
+   "stop": 3.99,
+   "target": 4.64,
+   "breakeven": 4.45,
+   "shares": 18,
+   "cost": 76.5,
+   "risk": 4.68,
+   "reward": 7.02,
+   "stop_pct": 6.12,
+   "type": "pullback",
+   "price": 4.12,
+   "change": 0.73,
+   "rvol": 0.2,
+   "ticker": "SSP",
+   "sector": "Communication Services",
+   "name": "E.W. Scripps Company (The)",
+   "earnings": "2027-02-24",
+   "news": "https://finance.yahoo.com/quote/SSP/news",
+   "grade": "C",
+   "fscore": 3,
+   "good": [
+    "42% margins",
+    "cash-flow positive"
+   ],
+   "bad": [
+    "heavy debt $2,581M vs $83M cash"
+   ]
+  },
+  {
+   "entry": 3.92,
+   "stop": 3.71,
+   "target": 4.23,
+   "breakeven": 4.08,
+   "shares": 23,
+   "cost": 90.16,
+   "risk": 4.83,
+   "reward": 7.13,
+   "stop_pct": 5.36,
+   "type": "pullback",
+   "price": 3.84,
+   "change": 0.52,
+   "rvol": 0.19,
+   "ticker": "TTEC",
+   "sector": "Technology",
+   "name": "TTEC Holdings, Inc.",
+   "earnings": "2027-02-25",
+   "news": "https://finance.yahoo.com/quote/TTEC/news",
+   "grade": "D",
+   "fscore": 2,
+   "good": [
+    "cash-flow positive"
+   ],
+   "bad": [
+    "revenue -5%",
+    "heavy debt $900M vs $91M cash"
    ]
   }
  ],
  "history": [
+  {
+   "date": "2026-12-24 15:47 ET",
+   "picks": [
+    {
+     "entry": 15.52,
+     "stop": 14.71,
+     "target": 16.73,
+     "breakeven": 16.12,
+     "shares": 6,
+     "cost": 93.12,
+     "risk": 4.86,
+     "reward": 7.26,
+     "stop_pct": 5.22,
+     "type": "pullback",
+     "price": 15.33,
+     "change": 2.06,
+     "rvol": 0.57,
+     "ticker": "TTD",
+     "sector": "Communication Services",
+     "name": "The Trade Desk, Inc.",
+     "earnings": "2027-02-25",
+     "news": "https://finance.yahoo.com/quote/TTD/news",
+     "grade": "B",
+     "fscore": 4,
+     "good": [
+      "76% margins",
+      "more cash than debt",
+      "cash-flow positive"
+     ],
+     "bad": [
+      "revenue -0%"
+     ]
+    },
+    {
+     "entry": 4.25,
+     "stop": 3.99,
+     "target": 4.64,
+     "breakeven": 4.45,
+     "shares": 18,
+     "cost": 76.5,
+     "risk": 4.68,
+     "reward": 7.02,
+     "stop_pct": 6.12,
+     "type": "pullback",
+     "price": 4.12,
+     "change": 0.73,
+     "rvol": 0.2,
+     "ticker": "SSP",
+     "sector": "Communication Services",
+     "name": "E.W. Scripps Company (The)",
+     "earnings": "2027-02-24",
+     "news": "https://finance.yahoo.com/quote/SSP/news",
+     "grade": "C",
+     "fscore": 3,
+     "good": [
+      "42% margins",
+      "cash-flow positive"
+     ],
+     "bad": [
+      "heavy debt $2,581M vs $83M cash"
+     ]
+    },
+    {
+     "entry": 3.92,
+     "stop": 3.71,
+     "target": 4.23,
+     "breakeven": 4.08,
+     "shares": 23,
+     "cost": 90.16,
+     "risk": 4.83,
+     "reward": 7.13,
+     "stop_pct": 5.36,
+     "type": "pullback",
+     "price": 3.84,
+     "change": 0.52,
+     "rvol": 0.19,
+     "ticker": "TTEC",
+     "sector": "Technology",
+     "name": "TTEC Holdings, Inc.",
+     "earnings": "2027-02-25",
+     "news": "https://finance.yahoo.com/quote/TTEC/news",
+     "grade": "D",
+     "fscore": 2,
+     "good": [
+      "cash-flow positive"
+     ],
+     "bad": [
+      "revenue -5%",
+      "heavy debt $900M vs $91M cash"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-23 15:51 ET",
    "picks": [
@@ -301,15 +452,11 @@
   {
    "date": "2026-10-20 11:04 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-19 16:01 ET",
-   "picks": []
   }
  ],
  "market": {
   "ok": true,
-  "note": "Market healthy: QQQ +0.3% vs its 50-day average"
+  "note": "Market check unavailable"
  },
  "skipped": [],
  "tracked": [
@@ -542,20 +689,55 @@
    "target": 4.25,
    "breakeven": 4.01,
    "market_ok": true,
+   "status": "open",
+   "type": "pullback",
+   "fill": 3.78,
+   "filled": "2026-12-24"
+  },
+  {
+   "ticker": "TTD",
+   "date": "2026-12-24",
+   "entry": 15.52,
+   "stop": 14.71,
+   "target": 16.73,
+   "breakeven": 16.12,
+   "market_ok": true,
+   "status": "waiting",
+   "type": "pullback"
+  },
+  {
+   "ticker": "SSP",
+   "date": "2026-12-24",
+   "entry": 4.25,
+   "stop": 3.99,
+   "target": 4.64,
+   "breakeven": 4.45,
+   "market_ok": true,
+   "status": "waiting",
+   "type": "pullback"
+  },
+  {
+   "ticker": "TTEC",
+   "date": "2026-12-24",
+   "entry": 3.92,
+   "stop": 3.71,
+   "target": 4.23,
+   "breakeven": 4.08,
+   "market_ok": true,
    "status": "waiting",
    "type": "pullback"
   }
  ],
  "scorecard": {
-  "alerts": 16,
-  "filled": 11,
+  "alerts": 19,
+  "filled": 12,
   "closed": 10,
   "wins": 1,
   "win_rate": 10,
   "avg_r": -0.57,
   "per_trade": -2.76,
-  "open": 1,
-  "waiting": 1,
+  "open": 2,
+  "waiting": 3,
   "by_type": {
    "pullback": {
     "closed": 10,
@@ -570,10 +752,10 @@
   "watch": []
  },
  "options": {
-  "date": "2026-12-23 15:51 ET",
+  "date": "2026-12-24 15:47 ET",
   "market_ok": true,
   "picks": [],
-  "signals": 2,
-  "checked": 340
+  "signals": 0,
+  "checked": 350
  }
 }
