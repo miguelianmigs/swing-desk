@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 15:47 ET",
+ "updated": "2026-12-25 15:45 ET",
  "account": 243.0,
  "risk_pct": 2.0,
  "latest": [
@@ -93,6 +93,99 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-25 15:45 ET",
+   "picks": [
+    {
+     "entry": 15.52,
+     "stop": 14.71,
+     "target": 16.73,
+     "breakeven": 16.12,
+     "shares": 6,
+     "cost": 93.12,
+     "risk": 4.86,
+     "reward": 7.26,
+     "stop_pct": 5.22,
+     "type": "pullback",
+     "price": 15.33,
+     "change": 2.06,
+     "rvol": 0.57,
+     "ticker": "TTD",
+     "sector": "Communication Services",
+     "name": "The Trade Desk, Inc.",
+     "earnings": "2027-02-25",
+     "news": "https://finance.yahoo.com/quote/TTD/news",
+     "grade": "B",
+     "fscore": 4,
+     "good": [
+      "76% margins",
+      "more cash than debt",
+      "cash-flow positive"
+     ],
+     "bad": [
+      "revenue -0%"
+     ]
+    },
+    {
+     "entry": 4.25,
+     "stop": 3.99,
+     "target": 4.64,
+     "breakeven": 4.45,
+     "shares": 18,
+     "cost": 76.5,
+     "risk": 4.68,
+     "reward": 7.02,
+     "stop_pct": 6.12,
+     "type": "pullback",
+     "price": 4.12,
+     "change": 0.73,
+     "rvol": 0.2,
+     "ticker": "SSP",
+     "sector": "Communication Services",
+     "name": "E.W. Scripps Company (The)",
+     "earnings": "2027-02-24",
+     "news": "https://finance.yahoo.com/quote/SSP/news",
+     "grade": "C",
+     "fscore": 3,
+     "good": [
+      "42% margins",
+      "cash-flow positive"
+     ],
+     "bad": [
+      "heavy debt $2,581M vs $83M cash"
+     ]
+    },
+    {
+     "entry": 3.92,
+     "stop": 3.71,
+     "target": 4.23,
+     "breakeven": 4.08,
+     "shares": 23,
+     "cost": 90.16,
+     "risk": 4.83,
+     "reward": 7.13,
+     "stop_pct": 5.36,
+     "type": "pullback",
+     "price": 3.84,
+     "change": 0.52,
+     "rvol": 0.19,
+     "ticker": "TTEC",
+     "sector": "Technology",
+     "name": "TTEC Holdings, Inc.",
+     "earnings": "2027-02-25",
+     "news": "https://finance.yahoo.com/quote/TTEC/news",
+     "grade": "D",
+     "fscore": 2,
+     "good": [
+      "cash-flow positive"
+     ],
+     "bad": [
+      "revenue -5%",
+      "heavy debt $900M vs $91M cash"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-24 15:47 ET",
    "picks": [
@@ -448,15 +541,11 @@
   {
    "date": "2026-10-20 15:58 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-20 11:04 ET",
-   "picks": []
   }
  ],
  "market": {
   "ok": true,
-  "note": "Market check unavailable"
+  "note": "Market healthy: QQQ +1.4% vs its 50-day average"
  },
  "skipped": [],
  "tracked": [
@@ -752,7 +841,7 @@
   "watch": []
  },
  "options": {
-  "date": "2026-12-24 15:47 ET",
+  "date": "2026-12-25 15:45 ET",
   "market_ok": true,
   "picks": [],
   "signals": 0,
