@@ -1,39 +1,13 @@
 {
- "updated": "2026-12-28 19:16 ET",
+ "updated": "2026-12-29 16:53 ET",
  "account": 243.0,
  "risk_pct": 2.0,
- "latest": [
-  {
-   "entry": 4.24,
-   "stop": 3.99,
-   "target": 4.62,
-   "breakeven": 4.43,
-   "shares": 19,
-   "cost": 80.56,
-   "risk": 4.75,
-   "reward": 7.22,
-   "stop_pct": 5.9,
-   "type": "pullback",
-   "price": 4.13,
-   "change": 0.24,
-   "rvol": 0.37,
-   "ticker": "SSP",
-   "sector": "Communication Services",
-   "name": "E.W. Scripps Company (The)",
-   "earnings": "2027-02-24",
-   "news": "https://finance.yahoo.com/quote/SSP/news",
-   "grade": "C",
-   "fscore": 3,
-   "good": [
-    "42% margins",
-    "cash-flow positive"
-   ],
-   "bad": [
-    "heavy debt $2,581M vs $83M cash"
-   ]
-  }
- ],
+ "latest": [],
  "history": [
+  {
+   "date": "2026-12-29 16:53 ET",
+   "picks": []
+  },
   {
    "date": "2026-12-28 19:16 ET",
    "picks": [
@@ -508,15 +482,11 @@
   {
    "date": "2026-10-21 15:59 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-21 11:02 ET",
-   "picks": []
   }
  ],
  "market": {
   "ok": true,
-  "note": "Market healthy: QQQ +1.2% vs its 50-day average"
+  "note": "Market healthy: QQQ +0.7% vs its 50-day average"
  },
  "skipped": [],
  "tracked": [
@@ -762,7 +732,7 @@
    "target": 16.73,
    "breakeven": 16.12,
    "market_ok": true,
-   "status": "waiting",
+   "status": "no_fill",
    "type": "pullback"
   },
   {
@@ -773,7 +743,7 @@
    "target": 4.64,
    "breakeven": 4.45,
    "market_ok": true,
-   "status": "waiting",
+   "status": "no_fill",
    "type": "pullback"
   },
   {
@@ -784,7 +754,7 @@
    "target": 4.23,
    "breakeven": 4.08,
    "market_ok": true,
-   "status": "waiting",
+   "status": "no_fill",
    "type": "pullback"
   }
  ],
@@ -797,7 +767,7 @@
   "avg_r": -0.57,
   "per_trade": -2.76,
   "open": 2,
-  "waiting": 3,
+  "waiting": 0,
   "by_type": {
    "pullback": {
     "closed": 10,
@@ -812,10 +782,10 @@
   "watch": []
  },
  "options": {
-  "date": "2026-12-28 19:16 ET",
+  "date": "2026-12-29 16:53 ET",
   "market_ok": true,
   "picks": [],
-  "signals": 1,
-  "checked": 336
+  "signals": 5,
+  "checked": 359
  }
 }
