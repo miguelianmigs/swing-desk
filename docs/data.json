@@ -1,68 +1,13 @@
 {
- "updated": "2026-12-30 19:03 ET",
+ "updated": "2026-12-31 16:29 ET",
  "account": 243.0,
  "risk_pct": 2.0,
- "latest": [
-  {
-   "entry": 5.62,
-   "stop": 5.06,
-   "target": 6.46,
-   "breakeven": 6.04,
-   "shares": 8,
-   "cost": 44.96,
-   "risk": 4.48,
-   "reward": 6.72,
-   "stop_pct": 9.96,
-   "type": "pullback",
-   "price": 5.52,
-   "change": 5.95,
-   "rvol": 1.31,
-   "ticker": "NABL",
-   "sector": "Technology",
-   "name": "N-able, Inc.",
-   "earnings": "2027-02-18",
-   "news": "https://finance.yahoo.com/quote/NABL/news",
-   "grade": "C",
-   "fscore": 3,
-   "good": [
-    "79% margins",
-    "cash-flow positive"
-   ],
-   "bad": [
-    "heavy debt $434M vs $92M cash"
-   ]
-  },
-  {
-   "entry": 3.97,
-   "stop": 3.68,
-   "target": 4.41,
-   "breakeven": 4.19,
-   "shares": 16,
-   "cost": 63.52,
-   "risk": 4.64,
-   "reward": 7.04,
-   "stop_pct": 7.3,
-   "type": "pullback",
-   "price": 3.96,
-   "change": 3.66,
-   "rvol": 0.79,
-   "ticker": "TTEC",
-   "sector": "Technology",
-   "name": "TTEC Holdings, Inc.",
-   "earnings": "2027-02-25",
-   "news": "https://finance.yahoo.com/quote/TTEC/news",
-   "grade": "D",
-   "fscore": 2,
-   "good": [
-    "cash-flow positive"
-   ],
-   "bad": [
-    "revenue -5%",
-    "heavy debt $900M vs $91M cash"
-   ]
-  }
- ],
+ "latest": [],
  "history": [
+  {
+   "date": "2026-12-31 16:29 ET",
+   "picks": []
+  },
   {
    "date": "2026-12-30 19:03 ET",
    "picks": [
@@ -596,15 +541,11 @@
   {
    "date": "2026-10-22 16:01 ET",
    "picks": []
-  },
-  {
-   "date": "2026-10-22 11:03 ET",
-   "picks": []
   }
  ],
  "market": {
-  "ok": true,
-  "note": "Market healthy: QQQ +0.1% vs its 50-day average"
+  "ok": false,
+  "note": "Market weak: QQQ -0.8% vs its 50-day average"
  },
  "skipped": [],
  "tracked": [
@@ -894,20 +835,22 @@
    "target": 4.41,
    "breakeven": 4.19,
    "market_ok": true,
-   "status": "waiting",
-   "type": "pullback"
+   "status": "open",
+   "type": "pullback",
+   "fill": 3.97,
+   "filled": "2026-12-31"
   }
  ],
  "scorecard": {
   "alerts": 21,
-  "filled": 12,
+  "filled": 13,
   "closed": 10,
   "wins": 1,
   "win_rate": 10,
   "avg_r": -0.57,
   "per_trade": -2.76,
-  "open": 2,
-  "waiting": 2,
+  "open": 3,
+  "waiting": 1,
   "by_type": {
    "pullback": {
     "closed": 10,
@@ -922,10 +865,10 @@
   "watch": []
  },
  "options": {
-  "date": "2026-12-30 19:03 ET",
-  "market_ok": true,
+  "date": "2026-12-31 16:29 ET",
+  "market_ok": false,
   "picks": [],
-  "signals": 4,
-  "checked": 317
+  "signals": 0,
+  "checked": 0
  }
 }
